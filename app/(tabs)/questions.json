@@ -1,0 +1,28 @@
+{
+  "facile": [
+    {
+      "question": "Quelle est la capitale de la France ?",
+      "options": ["Paris", "Lyon", "Marseille", "Nice"],
+      "answer": "Paris"
+    },
+    {
+      "question": "Combien font 2 + 2 ?",
+      "options": ["3", "4", "5", "6"],
+      "answer": "4"
+    }
+  ],
+  "moyen": [
+    {
+      "question": "Qui a peint la Joconde ?",
+      "options": ["Picasso", "Van Gogh", "Da Vinci", "Monet"],
+      "answer": "Da Vinci"
+    }
+  ],
+  "difficile": [
+    {
+      "question": "Quelle est la racine carrée de 256 ?",
+      "options": ["14", "15", "16", "18"],
+      "answer": "16"
+    }
+  ]
+}
