@@ -1,28 +1,116 @@
 {
-  "facile": [
-    {
-      "question": "Quelle est la capitale de la France ?",
-      "options": ["Paris", "Lyon", "Marseille", "Nice"],
-      "answer": "Paris"
-    },
-    {
-      "question": "Combien font 2 + 2 ?",
-      "options": ["3", "4", "5", "6"],
-      "answer": "4"
-    }
-  ],
-  "moyen": [
-    {
-      "question": "Qui a peint la Joconde ?",
-      "options": ["Picasso", "Van Gogh", "Da Vinci", "Monet"],
-      "answer": "Da Vinci"
-    }
-  ],
-  "difficile": [
-    {
-      "question": "Quelle est la racine carrée de 256 ?",
-      "options": ["14", "15", "16", "18"],
-      "answer": "16"
-    }
-  ]
+  "facile": {
+    "stage1": [
+      {"question":"Quelle est la capitale de la France ?","options":["Paris","Lyon","Marseille","Nice"],"answer":"Paris"},
+      {"question":"Combien font 2 + 2 ?","options":["3","4","5","6"],"answer":"4"},
+      {"question":"Quelle couleur obtient-on en mélangeant du bleu et du jaune ?","options":["Vert","Orange","Violet","Rouge"],"answer":"Vert"},
+      {"question":"Combien de jours y a-t-il dans une semaine ?","options":["5","6","7","8"],"answer":"7"},
+      {"question":"Quel animal est surnommé 'le roi de la jungle' ?","options":["Tigre","Éléphant","Lion","Guépard"],"answer":"Lion"},
+      {"question":"Quelle est la couleur du ciel par temps clair ?","options":["Bleu","Vert","Gris","Rouge"],"answer":"Bleu"},
+      {"question":"Combien y a-t-il d'heures dans une journée ?","options":["12","24","48","60"],"answer":"24"},
+      {"question":"Quel fruit est jaune et courbé ?","options":["Banane","Pomme","Orange","Mangue"],"answer":"Banane"},
+      {"question":"Combien de côtés a un triangle ?","options":["3","4","5","6"],"answer":"3"},
+      {"question":"Quel est le principal gaz que nous respirons ?","options":["Oxygène","Azote","Dioxyde de carbone","Hydrogène"],"answer":"Oxygène"}
+    ],
+    "stage2": [
+      {"question":"Combien de continents y a-t-il sur Terre ?","options":["5","6","7","8"],"answer":"7"},
+      {"question":"Quel est le symbole chimique de l’eau ?","options":["O2","H2O","CO2","HO"],"answer":"H2O"},
+      {"question":"Quelle est la couleur d’un citron ?","options":["Jaune","Vert","Rouge","Bleu"],"answer":"Jaune"},
+      {"question":"Combien de minutes dans une heure ?","options":["50","55","60","65"],"answer":"60"},
+      {"question":"Quel est le nom du président actuel de la France ?","options":["Macron","Hollande","Sarkozy","Le Pen"],"answer":"Macron"},
+      {"question":"Quel est le plus grand mammifère ?","options":["Éléphant","Baleine bleue","Girafe","Rhinocéros"],"answer":"Baleine bleue"},
+      {"question":"Combien de saisons y a-t-il dans une année ?","options":["2","3","4","5"],"answer":"4"},
+      {"question":"Quelle planète est surnommée la planète rouge ?","options":["Mars","Vénus","Jupiter","Saturne"],"answer":"Mars"},
+      {"question":"Quel instrument mesure la température ?","options":["Thermomètre","Baromètre","Hygromètre","Altimètre"],"answer":"Thermomètre"},
+      {"question":"Combien de joueurs dans une équipe de football ?","options":["9","10","11","12"],"answer":"11"}
+    ],
+    "stage3": [
+      {"question":"Quel est le plus petit état du monde ?","options":["Vatican","Monaco","Malte","San Marin"],"answer":"Vatican"},
+      {"question":"Quel océan borde Madagascar ?","options":["Atlantique","Indien","Pacifique","Arctique"],"answer":"Indien"},
+      {"question":"Quelle est la langue officielle de Madagascar ?","options":["Français","Malagasy","Anglais","Espagnol"],"answer":"Malagasy"},
+      {"question":"Combien de doigts avons-nous aux mains ?","options":["8","9","10","12"],"answer":"10"},
+      {"question":"Quel est le métal utilisé pour fabriquer les pièces de 1€ ?","options":["Cuivre","Nickel","Aluminium","Or"],"answer":"Nickel"},
+      {"question":"Quelle est la capitale de l’Italie ?","options":["Rome","Milan","Venise","Naples"],"answer":"Rome"},
+      {"question":"Combien de continents commencent par la lettre 'A' ?","options":["1","2","3","4"],"answer":"3"},
+      {"question":"Quel est le plus long fleuve du monde ?","options":["Nil","Amazone","Yangzi","Mississippi"],"answer":"Amazone"},
+      {"question":"Quelle est la forme de la Terre ?","options":["Plate","Sphérique","Carrée","Rectangulaire"],"answer":"Sphérique"},
+      {"question":"Combien de planètes dans le système solaire ?","options":["7","8","9","10"],"answer":"8"}
+    ]
+  },
+  "moyen": {
+    "stage1":[
+      {"question":"Qui a peint la Joconde ?","options":["Picasso","Van Gogh","Da Vinci","Monet"],"answer":"Da Vinci"},
+      {"question":"Quelle est la planète la plus proche du Soleil ?","options":["Vénus","Mercure","Mars","Terre"],"answer":"Mercure"},
+      {"question":"En quelle année l’homme a-t-il marché sur la Lune pour la première fois ?","options":["1965","1969","1972","1975"],"answer":"1969"},
+      {"question":"Quel est l’océan le plus vaste du monde ?","options":["Atlantique","Indien","Arctique","Pacifique"],"answer":"Pacifique"},
+      {"question":"Qui a écrit 'Les Misérables' ?","options":["Victor Hugo","Balzac","Zola","Molière"],"answer":"Victor Hugo"},
+      {"question":"Quel est le symbole chimique de l’eau ?","options":["O2","H2O","CO2","HO"],"answer":"H2O"},
+      {"question":"Combien de continents y a-t-il sur Terre ?","options":["5","6","7","8"],"answer":"7"},
+      {"question":"Quel pays a gagné la Coupe du monde 2018 ?","options":["Brésil","Allemagne","France","Argentine"],"answer":"France"},
+      {"question":"Quelle est la capitale de l’Allemagne ?","options":["Berlin","Munich","Hambourg","Francfort"],"answer":"Berlin"},
+      {"question":"Quel instrument mesure la pression atmosphérique ?","options":["Baromètre","Thermomètre","Hygromètre","Altimètre"],"answer":"Baromètre"}
+    ],
+    "stage2":[
+      {"question":"Qui a inventé l’ampoule électrique ?","options":["Tesla","Edison","Volta","Faraday"],"answer":"Edison"},
+      {"question":"Quelle est la vitesse de la lumière ?","options":["300 000 km/s","150 000 km/s","30 000 km/s","3 000 km/s"],"answer":"300 000 km/s"},
+      {"question":"Quelle est la capitale de l’Espagne ?","options":["Madrid","Barcelone","Séville","Valence"],"answer":"Madrid"},
+      {"question":"Combien d’os dans le corps humain ?","options":["196","206","216","226"],"answer":"206"},
+      {"question":"Quelle est la capitale du Japon ?","options":["Tokyo","Kyoto","Osaka","Hiroshima"],"answer":"Tokyo"},
+      {"question":"Qui a découvert l’Amérique ?","options":["Colomb","Magellan","Vespucci","Cook"],"answer":"Colomb"},
+      {"question":"Quel est l’organe principal de la respiration ?","options":["Poumons","Cœur","Foie","Estomac"],"answer":"Poumons"},
+      {"question":"Quelle est la monnaie du Royaume-Uni ?","options":["Livre","Euro","Dollar","Yen"],"answer":"Livre"},
+      {"question":"Quel gaz les plantes utilisent-elles pour la photosynthèse ?","options":["CO2","O2","N2","H2O"],"answer":"CO2"},
+      {"question":"Quelle est la capitale de l’Italie ?","options":["Rome","Milan","Venise","Naples"],"answer":"Rome"}
+    ],
+    "stage3":[
+      {"question":"Qui a écrit 'Hamlet' ?","options":["Shakespeare","Molière","Victor Hugo","Goethe"],"answer":"Shakespeare"},
+      {"question":"Quelle est la capitale de la Russie ?","options":["Moscou","Saint-Pétersbourg","Kiev","Minsk"],"answer":"Moscou"},
+      {"question":"Quel est le plus grand désert du monde ?","options":["Sahara","Gobi","Kalahari","Antarctique"],"answer":"Antarctique"},
+      {"question":"Combien de dents un adulte possède-t-il normalement ?","options":["28","30","32","34"],"answer":"32"},
+      {"question":"Quelle est la planète la plus grande du système solaire ?","options":["Jupiter","Saturne","Terre","Neptune"],"answer":"Jupiter"},
+      {"question":"Quel est l’organe le plus lourd du corps humain ?","options":["Cœur","Foie","Poumons","Cerveau"],"answer":"Foie"},
+      {"question":"Qui a inventé le téléphone ?","options":["Bell","Edison","Tesla","Volta"],"answer":"Bell"},
+      {"question":"Quelle est la capitale du Canada ?","options":["Ottawa","Toronto","Montréal","Vancouver"],"answer":"Ottawa"},
+      {"question":"Combien de chromosomes possède l’humain ?","options":["46","44","48","42"],"answer":"46"},
+      {"question":"Quel est le plus haut sommet du monde ?","options":["Everest","K2","Kangchenjunga","Lhotse"],"answer":"Everest"}
+    ]
+  },
+  "difficile": {
+    "stage1":[
+      {"question":"Quelle est la racine carrée de 256 ?","options":["14","15","16","18"],"answer":"16"},
+      {"question":"Qui a proposé la théorie de la relativité ?","options":["Einstein","Newton","Galilée","Planck"],"answer":"Einstein"},
+      {"question":"Quel est le plus long fleuve du monde ?","options":["Nil","Amazone","Yangzi Jiang","Mississippi"],"answer":"Amazone"},
+      {"question":"Quelle est la capitale de l’Australie ?","options":["Sydney","Melbourne","Canberra","Perth"],"answer":"Canberra"},
+      {"question":"Combien d’éléments chimiques se trouvent dans le tableau périodique (2023) ?","options":["108","114","118","120"],"answer":"118"},
+      {"question":"Quel est le premier homme à avoir voyagé dans l’espace ?","options":["Neil Armstrong","Youri Gagarine","Buzz Aldrin","John Glenn"],"answer":"Youri Gagarine"},
+      {"question":"Dans quelle ville se trouve le Colisée ?","options":["Rome","Athènes","Paris","Istanbul"],"answer":"Rome"},
+      {"question":"Quel est l'organe le plus lourd du corps humain ?","options":["Cœur","Foie","Poumons","Cerveau"],"answer":"Foie"},
+      {"question":"Qui a développé la théorie de la gravitation universelle ?","options":["Newton","Einstein","Galilée","Kepler"],"answer":"Newton"},
+      {"question":"Quelle est la capitale de l’Inde ?","options":["New Delhi","Mumbai","Bangalore","Calcutta"],"answer":"New Delhi"}
+    ],
+    "stage2":[
+      {"question":"Quel est le gaz le plus abondant dans l’atmosphère ?","options":["Oxygène","Azote","Dioxyde de carbone","Hydrogène"],"answer":"Azote"},
+      {"question":"Quel est le symbole chimique de l’or ?","options":["Au","Ag","Fe","Pb"],"answer":"Au"},
+      {"question":"Qui a écrit 'Le Petit Prince' ?","options":["Saint-Exupéry","Victor Hugo","Zola","Balzac"],"answer":"Saint-Exupéry"},
+      {"question":"Quel est le plus grand océan du monde ?","options":["Atlantique","Indien","Pacifique","Arctique"],"answer":"Pacifique"},
+      {"question":"Quelle est la capitale de la Chine ?","options":["Pékin","Shanghai","Hong Kong","Guangzhou"],"answer":"Pékin"},
+      {"question":"Combien de langues officielles en Suisse ?","options":["2","3","4","5"],"answer":"4"},
+      {"question":"Quel scientifique a découvert la radioactivité ?","options":["Curie","Einstein","Newton","Galilée"],"answer":"Curie"},
+      {"question":"Quel est le métal le plus léger ?","options":["Aluminium","Plomb","Fer","Or"],"answer":"Aluminium"},
+      {"question":"Combien de joueurs dans une équipe de basketball ?","options":["5","6","7","8"],"answer":"5"},
+      {"question":"Quelle est la capitale du Brésil ?","options":["Brasilia","Rio","São Paulo","Salvador"],"answer":"Brasilia"}
+    ],
+    "stage3":[
+      {"question":"Qui a peint 'La Nuit étoilée' ?","options":["Van Gogh","Picasso","Da Vinci","Monet"],"answer":"Van Gogh"},
+      {"question":"Quel est le plus haut volcan du monde ?","options":["Ojos del Salado","Etna","Vésuve","Kilimandjaro"],"answer":"Ojos del Salado"},
+      {"question":"Combien de muscles possède le corps humain ?","options":["600","650","700","750"],"answer":"650"},
+      {"question":"Quelle est la vitesse du son ?","options":["340 m/s","300 m/s","400 m/s","500 m/s"],"answer":"340 m/s"},
+      {"question":"Quel est le plus grand lac d’eau douce ?","options":["Lac Supérieur","Lac Victoria","Lac Tanganyika","Lac Baïkal"],"answer":"Lac Supérieur"},
+      {"question":"Quelle est la capitale de l’Égypte ?","options":["Le Caire","Alexandrie","Gizeh","Louxor"],"answer":"Le Caire"},
+      {"question":"Qui est le père de la psychanalyse ?","options":["Freud","Jung","Adler","Skinner"],"answer":"Freud"},
+      {"question":"Quel est le plus grand désert chaud ?","options":["Sahara","Gobi","Kalahari","Karakum"],"answer":"Sahara"},
+      {"question":"Quelle est la capitale de la Turquie ?","options":["Istanbul","Ankara","Izmir","Antalya"],"answer":"Ankara"},
+      {"question":"Qui a inventé l’ordinateur ?","options":["Charles Babbage","Alan Turing","John von Neumann","Konrad Zuse"],"answer":"Charles Babbage"}
+    ]
+  }
 }
